@@ -54,5 +54,5 @@ jobs:
           path: dist
       - uses: lycheeverse/lychee-action@v2
         with:
-          args: --no-progress --max-retries 3 --root-dir ${{ github.workspace }}/dist --exclude linkedin.com --exclude-mail --accept 200,204,206,429 './**/*.md' 'dist/**/*.html' 'src/data/*.ts'
+          args: --no-progress --max-retries 3 --root-dir ${{ github.workspace }}/dist --exclude linkedin.com --accept 200,204,206,429 './**/*.md' 'dist/**/*.html' 'src/data/*.ts'
           fail: true
