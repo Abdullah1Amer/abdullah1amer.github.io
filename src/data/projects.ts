@@ -8,7 +8,7 @@ import type { Category, Project } from "../lib/types";
  */
 
 /** Public repos that should never be shown on the site. */
-export const HIDDEN_REPOS = ["Aqaratkom", "abdullah1amer.github.io", "Abdullah1Amer"];
+export const HIDDEN_REPOS = ["github-slideshow", "itset-ops", "abdullah1amer.github.io", "Abdullah1Amer"];
 
 /** Repo topic → category, used for repos with no curated entry. First match wins. */
 export const TOPIC_CATEGORIES: [string[], Category][] = [
