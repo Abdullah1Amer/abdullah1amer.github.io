@@ -1,5 +1,5 @@
 import { Award, BookOpen, FileDown, GraduationCap } from "lucide-react";
-import { certifications, education, experience, languages, learning, profile } from "../data/profile";
+import { certifications, education, experience, languages, learning, profile, training } from "../data/profile";
 import { Reveal, Section } from "../lib/ui";
 
 export function Experience() {
@@ -52,6 +52,12 @@ export function Credentials() {
             </ul>
           ) : (
             <p className="mt-4 text-sm text-muted">Industry certifications will be listed here with verification links as they are earned. Coursework and security training are covered under current learning.</p>
+          )}
+          {training.length > 0 && (
+            <>
+              <h4 className="mt-6 text-sm font-semibold text-muted">Courses, exam passed</h4>
+              <ul className="mt-2 flex flex-wrap gap-1.5">{training.map((t) => <li key={t} className="chip !text-fg">{t}</li>)}</ul>
+            </>
           )}
         </Reveal>
         <Reveal className="card p-6" delay={0.1}>

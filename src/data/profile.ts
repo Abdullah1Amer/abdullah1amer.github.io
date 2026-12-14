@@ -199,6 +199,9 @@ export const certifications: { name: string; issuer: string; year?: string; url?
   { name: "Agile Project Management", issuer: "" },
 ];
 
+/** Vendor-track courses completed with the course exam passed (not vendor certification exams). */
+export const training = ["Cisco CCNP ENCOR", "Microsoft Azure", "AWS (Amazon Web Services)", "Google Workspace administration"];
+
 export const languages = ["Arabic (native)", "English (advanced)", "Indonesian / Malay (basic, learning)", "Dutch (basic, learning)"];
 
 export const learning = [
