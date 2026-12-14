@@ -14,14 +14,10 @@ export function CaseStudies({ projects }: { projects: Project[] }) {
           <Reveal key={p.slug} delay={i * 0.04} className={i === 0 ? "md:col-span-2" : ""}>
             <button onClick={() => openCase(p.slug)} className="card group relative h-full w-full overflow-hidden p-6 text-left transition hover:border-accent/60">
               <div aria-hidden className="absolute -right-24 -top-24 h-56 w-56 rounded-full bg-accent/10 blur-3xl transition group-hover:bg-cyan/15" />
-              <div className="relative flex flex-wrap items-center gap-2">
-                <span className="font-mono text-xs uppercase tracking-wider text-cyan">{p.category}</span>
-                <StatusBadge status={p.status} />
-                {p.visibility === "private" && <span className="chip"><Lock size={11} />Code not public</span>}
-              </div>
-              <h3 className="relative mt-3 text-xl font-semibold group-hover:text-accent">{p.title}</h3>
-              <p className="relative mt-2 max-w-3xl text-muted">{p.caseStudy!.problem}</p>
-              <span className="relative mt-4 inline-flex items-center gap-1 text-sm text-accent">Read the case study <ArrowRight size={15} className="transition group-hover:translate-x-0.5" /></span>
+              <h3 className="relative flex items-center justify-between gap-3 text-lg font-semibold group-hover:text-accent">
+                {p.title}
+                <ArrowRight size={16} className="shrink-0" aria-hidden />
+              </h3>
             </button>
           </Reveal>
         ))}
@@ -99,7 +95,7 @@ function CaseBody({ p }: { p: Project }) {
           {c.challenges.map((x) => (
             <div key={x.challenge} className="rounded-lg bg-raised/60 p-4 text-sm">
               <p className="font-medium">{x.challenge}</p>
-              <p className="mt-2 text-muted"><span className="text-ok">→</span> {x.solution}</p>
+              <p className="mt-2 text-muted"><span className="text-ok">â†’</span> {x.solution}</p>
             </div>
           ))}
         </div>
@@ -108,7 +104,7 @@ function CaseBody({ p }: { p: Project }) {
         {c.results.length ? <Bullets items={c.results} tone="ok" /> : <p className="text-sm text-muted">No measured outcomes are published for this project yet, so none are claimed.</p>}
       </Block>
       <Expand title="Future improvements" items={c.future} />
-      {c.documentation && <p className="text-sm"><a className="text-accent hover:underline" href={c.documentation} target="_blank" rel="noopener">Repository documentation →</a></p>}
+      {c.documentation && <p className="text-sm"><a className="text-accent hover:underline" href={c.documentation} target="_blank" rel="noopener">Repository documentation â†’</a></p>}
     </div>
   );
 }
