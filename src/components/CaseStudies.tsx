@@ -95,7 +95,7 @@ function CaseBody({ p }: { p: Project }) {
           {c.challenges.map((x) => (
             <div key={x.challenge} className="rounded-lg bg-raised/60 p-4 text-sm">
               <p className="font-medium">{x.challenge}</p>
-              <p className="mt-2 text-muted"><span className="text-ok">â†’</span> {x.solution}</p>
+              <p className="mt-2 text-muted"><span className="text-ok">→</span> {x.solution}</p>
             </div>
           ))}
         </div>
@@ -104,7 +104,7 @@ function CaseBody({ p }: { p: Project }) {
         {c.results.length ? <Bullets items={c.results} tone="ok" /> : <p className="text-sm text-muted">No measured outcomes are published for this project yet, so none are claimed.</p>}
       </Block>
       <Expand title="Future improvements" items={c.future} />
-      {c.documentation && <p className="text-sm"><a className="text-accent hover:underline" href={c.documentation} target="_blank" rel="noopener">Repository documentation â†’</a></p>}
+      {c.documentation && <p className="text-sm"><a className="text-accent hover:underline" href={c.documentation} target="_blank" rel="noopener">Repository documentation →</a></p>}
     </div>
   );
 }
