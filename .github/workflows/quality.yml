@@ -25,7 +25,7 @@ jobs:
       - run: npm run build
       - name: Validate data files
         run: node -e "const d=require('./public/data/repos.json'); if(!Array.isArray(d.repos)) throw new Error('repos.json invalid'); console.log(d.repos.length,'repos')"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: dist
           path: dist
