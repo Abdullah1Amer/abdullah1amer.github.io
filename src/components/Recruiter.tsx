@@ -22,7 +22,7 @@ export function Recruiter({ projects, role, setRole }: { projects: Project[]; ro
         <Reveal className="card p-6">
           <h3 className="text-sm font-semibold text-muted">Who</h3>
           <p className="mt-2 text-lg font-medium">{profile.name}: {profile.headline}, {profile.yearsExperience} years in IT, based in {profile.location}.</p>
-          <p className="mt-3 text-sm text-muted">Runs IT operations for a multi-company group and consults independently. CCNA, Network+, ITIL 4. Builds and runs infrastructure, then writes the tooling around it.</p>
+          <p className="mt-3 text-sm text-muted">Runs IT operations for a multi-company group and consults independently. CCNA, Network+, MCSA / MCSE, ITIL 4. Builds and runs infrastructure, then writes the tooling around it.</p>
         </Reveal>
         <Reveal className="card p-6" delay={0.05}>
           <h3 className="text-sm font-semibold text-muted">Problems I solve</h3>

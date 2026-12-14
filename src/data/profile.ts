@@ -188,6 +188,9 @@ export const education = [
 export const certifications: { name: string; issuer: string; year?: string; url?: string }[] = [
   { name: "Cisco Certified Network Associate (CCNA)", issuer: "Cisco (via CLS)", year: "2019" },
   { name: "CompTIA Network+ (N10-008)", issuer: "CompTIA (via AMIT)", year: "2021" },
+  { name: "MCSE (Microsoft Certified Solutions Expert)", issuer: "Microsoft" },
+  { name: "MCSA (Microsoft Certified Solutions Associate)", issuer: "Microsoft" },
+  { name: "MCITP (Microsoft Certified IT Professional)", issuer: "Microsoft" },
   { name: "ITIL 4 Foundation", issuer: "" },
   { name: "Microsoft 365 Administration & Security", issuer: "" },
   { name: "Sophos XG", issuer: "" },

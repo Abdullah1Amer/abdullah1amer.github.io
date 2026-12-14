@@ -19,7 +19,7 @@ const LINES = [
   ["whoami", `${profile.name}, ${profile.headline}`],
   ["focus", "it operations · infrastructure · security · automation"],
   ["uptime", `${profile.yearsExperience} years in IT`],
-  ["certs", "CCNA · Network+ · ITIL 4"],
+  ["certs", "CCNA · Network+ · MCSE · ITIL 4"],
 ];
 
 export function Hero({ stats }: { stats: { caseStudies: number; roles: number } }) {
