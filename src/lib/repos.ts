@@ -36,13 +36,13 @@ export function buildCatalog(snapshot: RepoSnapshot | null): Project[] {
   const curatedRepos = new Set(curated.filter((p) => p.repo).map((p) => p.repo!.toLowerCase()));
   for (const r of snapshot?.repos ?? []) {
     const key = r.name.toLowerCase();
-    if (hidden.has(key) || curatedRepos.has(key) || r.empty || r.fork) continue;
+    if (hidden.has(key) || curatedRepos.has(key) || r.fork) continue;
     out.push({
       slug: `repo-${key}`,
       title: titleCase(r.name),
-      tagline: r.description ?? "Public repository",
+      tagline: r.description ?? (r.empty ? "Public repository with no published commits." : "Public repository"),
       category: classify(r),
-      status: r.archived ? "Archived" : "Active",
+      status: r.archived ? "Archived" : r.empty ? "Planning" : "Active",
       featured: false,
       weight: 10,
       roles: [],
