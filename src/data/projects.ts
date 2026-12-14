@@ -302,18 +302,6 @@ export const projects: Project[] = [
     visibility: "private",
   },
   {
-    slug: "mizan-hr",
-    title: "Mizan HR (ميزان): HR & Payroll",
-    tagline: "Self-hosted HR and payroll web app with role-based access, leave requests and approvals, login lockout and session timeouts.",
-    category: "Business Management Systems",
-    status: "Complete",
-    featured: true,
-    weight: 68,
-    roles: ["IT Manager", "IT Operations Manager", "IT Consultant"],
-    tech: ["Docker", "HTTPS", "RBAC"],
-    visibility: "private",
-  },
-  {
     slug: "it-set-desk",
     title: "IT Set Desk: Helpdesk Ticketing",
     tagline: "IT helpdesk on Node.js and SQLite: role-based logins, real-time updates, Arabic / English, employee portal, SLA tracking and a tamper-evident audit log.",
