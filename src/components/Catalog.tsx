@@ -53,7 +53,7 @@ export function Catalog({ projects, loading, error, retry, role, setRole, user }
           <label className="relative w-full">
             <span className="sr-only">Search projects</span>
             <Search size={16} className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-muted" />
-            <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search projects, tech, categoriesâ€¦" className="w-full rounded-lg border border-line bg-bg py-2 pl-9 pr-3 text-sm placeholder:text-muted/70" />
+            <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search projects, tech, categories…" className="w-full rounded-lg border border-line bg-bg py-2 pl-9 pr-3 text-sm placeholder:text-muted/70" />
           </label>
           <div className="flex flex-wrap items-center gap-2">
             <label><span className="sr-only">Category</span><select className={sel} value={cat} onChange={(e) => setCat(e.target.value as Category | "all")}><option value="all">All categories</option>{presentCats.map((c) => <option key={c}>{c}</option>)}</select></label>
@@ -146,7 +146,7 @@ function Preview({ p, onClose }: { p: Project | null; onClose: () => void }) {
             {p.caseStudy && <><h4 className="mt-5 text-sm font-semibold">Problem</h4><p className="mt-1 text-sm text-muted">{p.caseStudy.problem}</p></>}
             <h4 className="mt-5 text-sm font-semibold">Technology</h4>
             <ul className="mt-2 flex flex-wrap gap-1.5">{p.tech.map((t) => <li key={t} className="chip">{t}</li>)}</ul>
-            {p.roles.length > 0 && <><h4 className="mt-5 text-sm font-semibold">Relevant for</h4><p className="mt-1 text-sm text-muted">{p.roles.join(" Â· ")}</p></>}
+            {p.roles.length > 0 && <><h4 className="mt-5 text-sm font-semibold">Relevant for</h4><p className="mt-1 text-sm text-muted">{p.roles.join(" · ")}</p></>}
             <div className="mt-6 flex flex-wrap gap-2">
               {p.caseStudy && <button onClick={() => { onClose(); openCase(p.slug); }} className="btn-primary">Read case study</button>}
               {p.repo && <a href={`https://github.com/Abdullah1Amer/${p.repo}`} className="btn-ghost" target="_blank" rel="noopener"><Github size={16} />Repository</a>}
