@@ -1,9 +1,8 @@
 import { AnimatePresence, motion } from "framer-motion";
-import { AlertTriangle, ExternalLink, Eye, LayoutGrid, List, Lock, RotateCcw, Search, Star, X } from "lucide-react";
+import { AlertTriangle, ChevronRight, ExternalLink, LayoutGrid, List, Lock, RotateCcw, Search, Star, X } from "lucide-react";
 import { Github } from "../lib/icons";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { CATEGORIES, type Category, type Project, type Role, type Status } from "../lib/types";
-import { relTime } from "../lib/repos";
 import { openCase, Section, StatusBadge } from "../lib/ui";
 
 type Sort = "relevance" | "updated" | "created" | "stars";
@@ -48,7 +47,7 @@ export function Catalog({ projects, loading, error, retry, role, setRole, user }
   const sel = "rounded-lg border border-line bg-surface px-2.5 py-2 text-sm text-fg";
 
   return (
-    <Section id="projects" eyebrow="Projects" title="Project catalog" intro={<>Public repositories sync automatically from <a className="text-accent hover:underline" href={`https://github.com/${user}`}>github.com/{user}</a>. Projects whose code isn't public are listed as write-ups, marked with a lock.</>}>
+    <Section id="projects" eyebrow="Projects" title="Project catalog" intro={<>Public repositories sync automatically from <a className="text-accent hover:underline" href={`https://github.com/${user}`}>github.com/{user}</a>. Select a project name to open its details.</>}>
       <div className="card p-3">
         <div className="flex flex-col gap-2">
           <label className="relative w-full">
@@ -101,7 +100,7 @@ export function Catalog({ projects, loading, error, retry, role, setRole, user }
           </div>
         ) : (
           <ul className={view === "grid" ? "grid gap-4 sm:grid-cols-2 lg:grid-cols-3" : "space-y-3"}>
-            {list.map((p) => <Card key={p.slug} p={p} view={view} onPreview={() => setPreview(p)} />)}
+            {list.map((p) => <Card key={p.slug} p={p} onPreview={() => setPreview(p)} />)}
           </ul>
         )}
       </div>
@@ -110,32 +109,14 @@ export function Catalog({ projects, loading, error, retry, role, setRole, user }
   );
 }
 
-function Card({ p, view, onPreview }: { p: Project; view: "grid" | "list"; onPreview: () => void }) {
+function Card({ p, onPreview }: { p: Project; onPreview: () => void }) {
   return (
-    <li
-      className={`card group relative flex p-5 transition hover:-translate-y-0.5 hover:border-accent/50 hover:shadow-lg hover:shadow-accent/5 ${view === "grid" ? "flex-col" : "flex-col gap-3 sm:flex-row sm:items-center"}`}>
-      <div className="flex-1">
-        <div className="flex flex-wrap items-center gap-2">
-          <span className="font-mono text-[11px] uppercase tracking-wider text-cyan">{p.category}</span>
-          {p.featured && <Star size={12} className="fill-warn text-warn" aria-label="Featured" />}
-          {p.visibility === "private" && <span className="inline-flex items-center gap-1 text-[11px] text-muted" title="Code not public"><Lock size={11} />write-up</span>}
-        </div>
-        <h3 className="mt-2 font-semibold leading-snug group-hover:text-accent">{p.title}</h3>
-        <p className="mt-1.5 line-clamp-3 text-sm text-muted">{p.tagline}</p>
-        {view === "grid" && (
-          <ul className="mt-3 flex flex-wrap gap-1.5">{p.tech.slice(0, 5).map((t) => <li key={t} className="chip">{t}</li>)}{p.tech.length > 5 && <li className="chip">+{p.tech.length - 5}</li>}</ul>
-        )}
-      </div>
-      <div className={`flex items-center gap-2 ${view === "grid" ? "mt-4 border-t border-line pt-3" : ""}`}>
-        <StatusBadge status={p.status} />
-        {p.updatedAt && <span className="whitespace-nowrap text-[11px] text-muted">{relTime(p.updatedAt)}</span>}
-        <div className="ml-auto flex items-center gap-1">
-          <button onClick={onPreview} className="rounded-md p-1.5 text-muted hover:bg-raised hover:text-fg" aria-label={`Quick preview: ${p.title}`}><Eye size={16} /></button>
-          {p.repo && <a href={`https://github.com/Abdullah1Amer/${p.repo}`} target="_blank" rel="noopener" className="rounded-md p-1.5 text-muted hover:bg-raised hover:text-fg" aria-label={`Repository: ${p.title}`}><Github size={16} /></a>}
-          {p.demo && <a href={p.demo} target="_blank" rel="noopener" className="rounded-md p-1.5 text-muted hover:bg-raised hover:text-fg" aria-label={`Live demo: ${p.title}`}><ExternalLink size={16} /></a>}
-          {p.caseStudy && <button onClick={() => openCase(p.slug)} className="ml-1 whitespace-nowrap rounded-md border border-line px-2 py-1 text-xs hover:border-accent/60">Case study</button>}
-        </div>
-      </div>
+    <li>
+      <button type="button" onClick={onPreview} aria-haspopup="dialog"
+        className="card flex h-full w-full items-center justify-between gap-3 p-5 text-left font-semibold transition hover:border-accent/60 hover:text-accent">
+        {p.title}
+        <ChevronRight size={16} className="shrink-0 text-muted" aria-hidden />
+      </button>
     </li>
   );
 }

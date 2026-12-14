@@ -8,7 +8,7 @@ import type { Category, Project } from "../lib/types";
  */
 
 /** Public repos that should never be shown on the site. */
-export const HIDDEN_REPOS = ["github-slideshow", "itset-ops", "digital-link-quotes", "abdullah1amer.github.io", "Abdullah1Amer"];
+export const HIDDEN_REPOS = ["Aqaratkom", "abdullah1amer.github.io", "Abdullah1Amer"];
 
 /** Repo topic → category, used for repos with no curated entry. First match wins. */
 export const TOPIC_CATEGORIES: [string[], Category][] = [
@@ -157,8 +157,6 @@ export const projects: Project[] = [
     weight: 80,
     roles: ["IT Consultant", "Cloud Engineer"],
     tech: ["TypeScript", "React", "Express", "PostgreSQL", "Drizzle ORM", "Tailwind CSS", "WhatsApp Cloud API", "Vercel"],
-    repo: "Aqaratkom",
-    demo: "https://aqaratkom.vercel.app",
     visibility: "public",
     credit: "Built in collaboration with GitHub user mohamedsharaf11.",
     caseStudy: {
@@ -199,7 +197,6 @@ export const projects: Project[] = [
         "Add automated tests and CI",
         "Remove the committed .env from the repo (fix proposed in a pull request)",
       ],
-      documentation: "https://github.com/Abdullah1Amer/Aqaratkom",
     },
   },
   {
