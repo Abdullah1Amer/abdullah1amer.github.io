@@ -8,9 +8,9 @@ import type { Category, Project } from "../lib/types";
  */
 
 /** Public repos that should never be shown on the site. */
-export const HIDDEN_REPOS = ["github-slideshow", "itset-ops", "digital-link-quotes", "abdullah1amer.github.io", "Abdullah1Amer"];
+export const HIDDEN_REPOS = ["Aqaratkom", "abdullah1amer.github.io", "Abdullah1Amer"];
 
-/** Repo topic → category, used for repos with no curated entry. First match wins. */
+/** Repo topic â†’ category, used for repos with no curated entry. First match wins. */
 export const TOPIC_CATEGORIES: [string[], Category][] = [
   [["security", "cybersecurity", "soc", "siem", "pentest", "dfir", "threat-hunting"], "Cybersecurity"],
   [["proxmox", "active-directory", "infrastructure", "windows-server", "virtualization", "backup"], "Infrastructure"],
@@ -63,7 +63,7 @@ export const projects: Project[] = [
         "DNS-level blocking of distracting categories, with exceptions where a role needs them",
         "Standard patch and deployment package for Windows endpoints",
         "Authenticated engineers portal on a custom domain",
-        "Low-current and network design for the new headquarters (15–30 workstations)",
+        "Low-current and network design for the new headquarters (15â€“30 workstations)",
       ],
       implementation: [
         "Repurposed an existing workstation as the Proxmox host and migrated server roles into VMs",
@@ -129,7 +129,7 @@ export const projects: Project[] = [
         "Bilingual reference data (name_en / name_ar)",
       ],
       implementation: [
-        "Wrote the specification before code, then built schema → API → UI",
+        "Wrote the specification before code, then built schema â†’ API â†’ UI",
         "Migrations and seed data with realistic local defaults (EGP, Cairo/Alexandria)",
         "Environment-based configuration for dev and production",
       ],
@@ -157,8 +157,6 @@ export const projects: Project[] = [
     weight: 80,
     roles: ["IT Consultant", "Cloud Engineer"],
     tech: ["TypeScript", "React", "Express", "PostgreSQL", "Drizzle ORM", "Tailwind CSS", "WhatsApp Cloud API", "Vercel"],
-    repo: "Aqaratkom",
-    demo: "https://aqaratkom.vercel.app",
     visibility: "public",
     credit: "Built in collaboration with GitHub user mohamedsharaf11.",
     caseStudy: {
@@ -199,7 +197,6 @@ export const projects: Project[] = [
         "Add automated tests and CI",
         "Remove the committed .env from the repo (fix proposed in a pull request)",
       ],
-      documentation: "https://github.com/Abdullah1Amer/Aqaratkom",
     },
   },
   {
@@ -327,7 +324,7 @@ export const projects: Project[] = [
   },
   {
     slug: "qabl-ma-yemshi",
-    title: "«قبل ما يمشي»: Knowledge Capture Bot",
+    title: "Â«Ù‚Ø¨Ù„ Ù…Ø§ ÙŠÙ…Ø´ÙŠÂ»: Knowledge Capture Bot",
     tagline: "A bot that interviews employees and turns what they know into SOPs, to cut the bus-factor risk before people leave.",
     category: "AI Applications",
     status: "Planning",
