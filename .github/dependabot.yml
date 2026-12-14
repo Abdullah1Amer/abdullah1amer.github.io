@@ -7,7 +7,6 @@ updates:
     groups:
       minor-and-patch:
         update-types: [minor, patch]
-    # Major upgrades (React 19, Vite 8, Tailwind 4…) are planned migrations, not automatic bumps.
     ignore:
       - dependency-name: "*"
         update-types: ["version-update:semver-major"]

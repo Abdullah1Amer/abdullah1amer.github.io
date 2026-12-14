@@ -17,9 +17,9 @@ function Counter({ to, suffix = "" }: { to: number; suffix?: string }) {
 
 const LINES = [
   ["whoami", `${profile.name}, ${profile.headline}`],
-  ["focus", "infrastructure · security · automation · consulting"],
+  ["focus", "it operations · infrastructure · security · automation"],
   ["uptime", `${profile.yearsExperience} years in IT`],
-  ["status", "open to senior infrastructure, security & IT leadership roles"],
+  ["certs", "CCNA · Network+ · ITIL 4"],
 ];
 
 export function Hero({ stats }: { stats: { caseStudies: number; roles: number } }) {
