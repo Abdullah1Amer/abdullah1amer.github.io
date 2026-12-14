@@ -1,0 +1,115 @@
+{
+  "user": "Abdullah1Amer",
+  "generatedAt": "2026-12-14T15:20:00Z",
+  "source": "snapshot",
+  "repos": [
+    {
+      "name": "itset-ops",
+      "fullName": "Abdullah1Amer/itset-ops",
+      "description": null,
+      "url": "https://github.com/Abdullah1Amer/itset-ops",
+      "homepage": null,
+      "language": null,
+      "languages": {},
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "empty": true,
+      "hasReadme": false,
+      "license": null,
+      "createdAt": "2026-11-14T04:04:03Z",
+      "updatedAt": "2026-11-20T22:55:26Z",
+      "pushedAt": "2026-11-14T04:04:04Z"
+    },
+    {
+      "name": "digital-link-quotes",
+      "fullName": "Abdullah1Amer/digital-link-quotes",
+      "description": null,
+      "url": "https://github.com/Abdullah1Amer/digital-link-quotes",
+      "homepage": null,
+      "language": "HTML",
+      "languages": {
+        "HTML": 1
+      },
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "empty": false,
+      "hasReadme": false,
+      "license": null,
+      "createdAt": "2026-11-28T21:22:46Z",
+      "updatedAt": "2026-11-28T21:27:06Z",
+      "pushedAt": "2026-11-29T00:05:01Z"
+    },
+    {
+      "name": "cyber-security-theme",
+      "fullName": "Abdullah1Amer/cyber-security-theme",
+      "description": null,
+      "url": "https://github.com/Abdullah1Amer/cyber-security-theme",
+      "homepage": null,
+      "language": "JavaScript",
+      "languages": {
+        "JavaScript": 1
+      },
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "empty": false,
+      "hasReadme": true,
+      "license": null,
+      "createdAt": "2026-11-20T16:25:56Z",
+      "updatedAt": "2026-11-20T16:29:49Z",
+      "pushedAt": "2026-11-20T16:29:45Z"
+    },
+    {
+      "name": "Aqaratkom",
+      "fullName": "Abdullah1Amer/Aqaratkom",
+      "description": null,
+      "url": "https://github.com/Abdullah1Amer/Aqaratkom",
+      "homepage": "https://aqaratkom.vercel.app",
+      "language": "TypeScript",
+      "languages": {
+        "TypeScript": 1
+      },
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "empty": false,
+      "hasReadme": false,
+      "license": null,
+      "createdAt": "2026-04-21T10:25:17Z",
+      "updatedAt": "2026-04-21T11:36:16Z",
+      "pushedAt": "2026-04-21T10:30:18Z"
+    },
+    {
+      "name": "github-slideshow",
+      "fullName": "Abdullah1Amer/github-slideshow",
+      "description": "A robot powered training repository :robot:",
+      "url": "https://github.com/Abdullah1Amer/github-slideshow",
+      "homepage": "https://lab.github.com/githubtraining/introduction-to-github",
+      "language": "HTML",
+      "languages": {
+        "HTML": 1
+      },
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "fork": false,
+      "archived": false,
+      "empty": false,
+      "hasReadme": true,
+      "license": "MIT",
+      "createdAt": "2021-07-04T20:04:47Z",
+      "updatedAt": "2021-07-04T20:04:53Z",
+      "pushedAt": "2021-07-04T20:04:49Z"
+    }
+  ]
+}
